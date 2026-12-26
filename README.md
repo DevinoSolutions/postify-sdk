@@ -2,8 +2,8 @@
 
 Official TypeScript SDK for the [Postify](https://usepostify.com) public API — schedule and publish social posts across 10 platforms from your own code.
 
-- **Docs:** https://app.usepostify.com/docs/api
-- **API reference:** https://app.usepostify.com/docs/api-reference
+- **Docs:** https://usepostify.com/docs/api
+- **API reference:** https://usepostify.com/docs/api-reference
 - **Get an API key:** https://app.usepostify.com/settings/api-keys
 
 ## Install
